@@ -28,7 +28,7 @@
       "additions": 1382,
       "complete": true,
       "deletions": 504,
-      "pushed_at": "2026-12-16T00:00:00Z"
+      "pushed_at": "2026-12-16T15:02:30Z"
     },
     "ImAno177/NT213_garak": {
       "additions": 43985,
@@ -37,28 +37,28 @@
       "pushed_at": "2026-01-25T02:40:18Z"
     },
     "ImAno177/PaperReader": {
-      "additions": 105562,
+      "additions": 168334,
       "complete": true,
-      "deletions": 37133,
-      "pushed_at": "2026-12-15T02:10:43Z"
+      "deletions": 38817,
+      "pushed_at": "2026-12-17T05:13:51Z"
     },
     "ImAno177/PaperReader-source-sample": {
       "additions": 1427,
       "complete": true,
-      "deletions": 406,
-      "pushed_at": "2026-11-13T14:49:37Z"
+      "deletions": 408,
+      "pushed_at": "2026-12-16T16:24:22Z"
     },
     "ImAno177/PaperReader-sources": {
-      "additions": 4981,
+      "additions": 5136,
       "complete": true,
-      "deletions": 460,
-      "pushed_at": "2026-12-15T02:06:41Z"
+      "deletions": 515,
+      "pushed_at": "2026-12-17T06:24:28Z"
     },
     "ImAno177/PaperReader-theme-sample": {
       "additions": 1485,
       "complete": true,
-      "deletions": 144,
-      "pushed_at": "2026-11-13T14:49:42Z"
+      "deletions": 146,
+      "pushed_at": "2026-12-16T16:24:32Z"
     },
     "ImAno177/android-security-lab": {
       "additions": 472,
@@ -145,10 +145,10 @@
       "pushed_at": "2026-09-21T18:43:32Z"
     },
     "ImAno177/paperreader-site": {
-      "additions": 12222,
+      "additions": 12224,
       "complete": true,
-      "deletions": 3656,
-      "pushed_at": "2026-11-14T02:21:28Z"
+      "deletions": 3659,
+      "pushed_at": "2026-12-16T16:24:37Z"
     },
     "ImAno177/portfolio": {
       "additions": 19361,
