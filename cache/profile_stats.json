@@ -28,7 +28,7 @@
       "additions": 1382,
       "complete": true,
       "deletions": 504,
-      "pushed_at": "2026-12-29T11:59:05Z"
+      "pushed_at": "2026-12-30T11:31:44Z"
     },
     "ImAno177/NT213_garak": {
       "additions": 43985,
@@ -37,10 +37,10 @@
       "pushed_at": "2026-01-25T02:40:18Z"
     },
     "ImAno177/PaperReader": {
-      "additions": 209791,
+      "additions": 213714,
       "complete": true,
-      "deletions": 81150,
-      "pushed_at": "2026-12-30T09:16:22Z"
+      "deletions": 81513,
+      "pushed_at": "2026-12-31T11:15:10Z"
     },
     "ImAno177/PaperReader-source-sample": {
       "additions": 1427,
@@ -49,10 +49,10 @@
       "pushed_at": "2026-12-25T07:41:50Z"
     },
     "ImAno177/PaperReader-sources": {
-      "additions": 10221,
+      "additions": 10385,
       "complete": true,
-      "deletions": 696,
-      "pushed_at": "2026-12-25T08:10:33Z"
+      "deletions": 2210,
+      "pushed_at": "2026-12-31T01:15:47Z"
     },
     "ImAno177/PaperReader-theme-sample": {
       "additions": 1485,
@@ -85,10 +85,10 @@
       "pushed_at": "2026-08-25T07:27:00Z"
     },
     "ImAno177/cstack": {
-      "additions": 843685,
+      "additions": 843955,
       "complete": true,
-      "deletions": 812990,
-      "pushed_at": "2026-12-25T10:49:31Z"
+      "deletions": 814892,
+      "pushed_at": "2026-12-30T15:51:11Z"
     },
     "ImAno177/defihacklabs-vuln-dataset": {
       "additions": 3085403,
@@ -145,10 +145,10 @@
       "pushed_at": "2026-09-21T18:43:32Z"
     },
     "ImAno177/paperreader-site": {
-      "additions": 12534,
+      "additions": 12745,
       "complete": true,
-      "deletions": 3802,
-      "pushed_at": "2026-12-25T08:26:55Z"
+      "deletions": 3860,
+      "pushed_at": "2026-12-30T23:53:47Z"
     },
     "ImAno177/portfolio": {
       "additions": 19361,
